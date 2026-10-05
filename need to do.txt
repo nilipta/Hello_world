@@ -1,0 +1,2 @@
+- Useful for returning multiple values from methods without creating custom classes. 
+

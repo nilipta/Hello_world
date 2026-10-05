@@ -1,0 +1,65 @@
+🧪 1. junit:junit:3.8.1
+Purpose: Unit testing framework
+Usage:
+- Provides annotations like @Test, assertions like assertEquals, and test runners.
+- Version 3.8.1 is quite old — lacks modern features like annotations (@Before, @After).
+Recommendation: Consider upgrading to JUnit 4 or 5 for better test lifecycle management and parameterized tests.
+
+🧮 2. org.javatuples:javatuples:1.2
+Purpose: Lightweight tuple library for Java
+Usage:
+- Offers immutable tuple types: Pair, Triplet, Quartet, up to Decade.
+- Useful for returning multiple values from methods without creating custom classes.
+Example:
+Pair<String, Integer> result = Pair.with("speed", 120);
+
+
+
+📈 3. com.espertech:esper:5.3.0
+Purpose: Complex Event Processing (CEP) engine
+Usage:
+- Real-time pattern detection in event streams.
+- Ideal for automotive analytics, ADAS telemetry, or CAN bus anomaly detection.
+- Uses EPL (Event Processing Language) similar to SQL for stream queries.
+Example:
+SELECT avg(speed) FROM VehicleEvent.win:time_batch(10 sec)
+
+
+
+🖥️ 4. org.fusesource:sigar:1.6.4
+Purpose: System Information Gathering And Reporting
+Usage:
+- Cross-platform access to CPU, memory, disk, network stats.
+- Useful for embedded diagnostics, resource profiling, or watchdog services.
+Note: Requires native binaries (sigar-x86-winnt.dll, etc.) — ensure they’re bundled or dynamically loaded.
+
+🧵 5. jnetpcap:jnetpcap:1.4.r1425-1f
+Purpose: Java wrapper for libpcap/WinPcap
+Usage:
+- Captures and analyzes raw network packets.
+- Can be used for SOME/IP traffic capture, but not decoding.
+- Requires native .dll/.so and java.library.path setup.
+Note: You’ll need to manually parse SOME/IP headers if using this for automotive Ethernet.
+
+🧰 6. commons-lang:commons-lang:2.6
+Purpose: Apache utility library for core Java enhancements
+Usage:
+- Adds helpers for StringUtils, ArrayUtils, ObjectUtils, etc.
+- Version 2.6 is legacy — superseded by org.apache.commons:commons-lang3.
+Example:
+String reversed = StringUtils.reverse("ADAS");
+
+
+
+🧠 Summary Table
+| Dependency 	| Purpose 					| Key Use Case 								| Notes | 
+| junit 		| Unit testing 				| Test automation 							| Upgrade recommended | 
+| javatuples 	| Tuple data structures 	| Multi-value returns 						| Lightweight, immutable | 
+| esper 		| Event stream processing 	| Real-time analytics, ADAS, CAN bus 		| Powerful CEP engine | 
+| sigar 		| System metrics 			| Embedded diagnostics, resource profiling 	| Native binaries required | 
+| jnetpcap 		| Packet capture 			| Raw SOME/IP traffic sniffing 				| Manual decoding needed | 
+| commons-lang 	| Utility functions 		| String/array manipulation 				| Consider switching to Lang3 | 
+
+
+
+Want help scaffolding a diagnostic pipeline using Esper + Sigar + jNetPcap? I can sketch out a modular service layer or EPL rules for CAN event detection.
