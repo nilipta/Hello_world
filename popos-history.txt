@@ -1854,6 +1854,7 @@
   399  du -lh -t 200m /home/nil-pop/Desktop/projects.7z
   400  du -lh -t 200m /media/nil-pop/program/projects/
   401  7z a -t7z -mx=9 /home/nil-pop/Desktop/projects.7z /media/nil-pop/program/projects/ -x\!node_modules/* -x\!UE_5.2/* -x\!2022.3.6f1/* -x\!STM32CubeIDE_1.17.0/* -x\!sqlserver/* -x\!postgres/data/* -x\!site-packages/* -x\!opencv/* -x\!mssql-server/* -x\!mssql-server/bin/* -x\!mssql-server/clusters/* -x\!gradle/cachee/* -x\!flutter/sdk/* -x\!flutter/rssapp-flutter/* -x\!electron/* -x\!blender/* -x\!android/sdk/* -x\!android-studio/* -x\!android-studio2023/*
+<<<<<<< Updated upstream
   402  df -lh
   403  sudo reboot
   404  df -lh
@@ -4553,3 +4554,543 @@
   941  history | tail -n 100
   942  history | tail -n 78
   943  history | tail -n 78 >> ~/Hello_world/popos-history.txt
+=======
+  402  sudo update-initramfs -u
+  403  sudo update-grub
+  404  sudo update-initramfs -u -k all
+  405  sudo apt install lm-sensors
+  406  sudo apt autoremove
+  407  sudo kernelstub -v
+  408  bootctl status
+  409  sudo sensors-detect
+  410  sensors
+  411  sudo bootctl update
+  412  sudo reboot
+  413  sudo dmidecode -t memory | grep -E 'Size:|Locator:'
+  414  free -h
+  415  lsblk -f
+  416  ls -l /dev/sdb1
+  417  ls -l /dev/sdb
+  418  df -h | grep media
+  419  sudo chown -R $USER:$USER /media/nil-pop/HDDstore/
+  420  histry | grep nvidia
+  421  history | grep nvidia
+  422  nvidia-smi
+  423  sudo apt-get update -y && sudo apt-get upgrade -y
+  424  sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
+  425  sudo chown -R $USER:$USER /media/nil-pop/HDDstore/
+  426  cd /media/nil-pop/HDDstore/Development/
+  427  ls
+  428  tar -xf flutter_linux_3.29.3-stable.tar.xz -C ./Flutter-sdk-3.29.3
+  429  mkdir flutter-sdk-3.29.3
+  430  tar -xf flutter_linux_3.29.3-stable.tar.xz -C ./flutter-sdk-3.29.3
+  431  echo $SHELL
+  432  ls flutter-sdk-3.29.3/
+  433  ls flutter-sdk-3.29.3/flutter/
+  434  mv flutter-sdk-3.29.3/flutter/ ./flutter-sdk-3.29.3/
+  435  mv flutter-sdk-3.29.3/flutter/* ./flutter-sdk-3.29.3/
+  436  ls flutter-sdk-3.29.3/
+  437  cd flutter-sdk-3.29.3/bin/
+  438  pwd
+  439  echo 'export PATH="/media/nil-pop/HDDstore/Development/flutter-sdk-3.29.3/bin:$PATH"' >> ~/.bashrc
+  440  nano ~/.bashrc 
+  441  source ~/.bashrc 
+  442  flutter --version
+  443  cd
+  444  flutter --version
+  445  nano ~/.bashrc 
+  446  source ~/.bashrc 
+  447  flutter --version
+  448  dart --version
+  449  /media/nil-pop/HDDstore/Development/flutter-sdk-3.29.3/bin/flutter --version
+  450  tail ~/.bashrc 
+  451  flutter --version
+  452  conda
+  453  nano .bashrc 
+  454  cd /dev/shm/
+  455  ls
+  456  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+  457  nano ~/.ipython/
+  458  rm ~/.ipython/
+  459  rm ~/.ipython/ -rf
+  460  rm ~/.jupyter/ -rf
+  461  nano ~/.sudo_as_admin_successful 
+  462  nano ~/.bashrc 
+  463  jupyter kernelspec list
+  464  nvidia-smi
+  465  ls
+  466  pwd
+  467  bash /dev/shm/Miniconda3-latest-Linux-x86_64.sh 
+  468  conda
+  469  source ~/.bashrc 
+  470  conda init bash
+  471  conda config --add envs_dirs /mnt/hddstore/Development/conda_envs/
+  472  ls
+  473  conda list
+  474  conda env list
+  475  nano .condarc 
+  476  conda config list | grep envs_dirs
+  477  conda config list
+  478  conda config -h
+  479  conda config -v
+  480  conda config --show
+  481  conda config --add pkgs_dirs /mnt/hddstore/Development/conda_pkgs/
+  482  conda info
+  483  mv ~/.conda/pkgs/* /mnt/hddstore/Development/conda_pkgs/
+  484  nvidia-smi
+  485  conda create -n torch_cuda13 python=3.11 -y
+  486  conda activate torch13_env
+  487  conda activate torch_cuda13
+  488  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130
+  489  pip install notebook ipykernel
+  490  python -m ipykernel install --user --name=torch_cuda13 --display-name "Python (torch13_env)"
+  491  jupyter notebook
+  492  jupyter kernelspec list
+  493  jupyter kernelspec remove tf-gpu
+  494  jupyter kernelspec list
+  495  jupyter kernelspec remove torch_cuda13
+  496  jupyter notebook
+  497  ls
+  498  ls -h
+  499  ls --hidden
+  500  ls --help
+  501  ls --help | grep hidden
+  502  ls --help | grep 
+  503  ls
+  504  ls Documents/
+  505  nano history.txt
+  506  docker run hello-world
+  507  sudo docker run hello-world
+  508  sudo systemctl status docker
+  509  sudo systemctl restart docker
+  510  sudo systemctl status docker
+  511  sudo docker run hello-world
+  512  docker compose -f ./docker-compose-SSD.yml up -d
+  513  nano docker-compose-SSD.yml 
+  514  docker compose -f ./docker-compose-SSD.yml up -d
+  515  docker compose -f ./docker-compose-SSD.yml down
+  516  nano docker-compose-SSD.yml 
+  517  docker compose -f ./docker-compose-SSD.yml pull
+  518  docker compose -f ./docker-compose-SSD.yml up
+  519  nano docker-compose-SSD.yml 
+  520  docker compose -f ./docker-compose-SSD.yml down
+  521  docker compose -f ./docker-compose-SSD.yml up
+  522  exit
+  523  conda info
+  524  docker -v
+  525  sudo apt update
+  526  sudo apt install docker.io
+  527  conda env list
+  528  conda activate torch_cuda13
+  529  python -V
+  530  jupyter notebook
+  531  conda deactivate
+  532  nano /home/nil-pop/Documents/docker/pyspark/docker-compose.yml
+  533  pwd
+  534  cd /home/nil-pop/Documents/docker/pyspark/
+  535  ls
+  536  nano docker-compose-SSD.yml 
+  537  docker compose -h
+  538  docker compose --help
+  539  docker --help
+  540  docker --version
+  541  ls
+  542  docker compose -f ./docker-compose-SSD.yml -d
+  543  docker compose -f ./docker-compose-SSD.yml up -d
+  544  docker compose version
+  545  docker-compose version
+  546  docker --version
+  547  docker compose version
+  548  sudo apt install docker-compose-plugin
+  549  sudo apt autoremove docker.io
+  550  sudo apt update
+  551  sudo apt install ca-certificates curl gnupg lsb-release
+  552  sudo mkdir -p /etc/apt/keyrings
+  553  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+  554  echo   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] \
+  555    https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" |   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  556  sudo apt update
+  557  sudo apt install docker.io
+  558  docker compose version
+  559  sudo apt install docker-compose-plugin
+  560  docker compose version
+  561  docker compose -f ./docker-compose-SSD.yml up -d
+  562  sudo usermod -aG docker $USER
+  563  newgrp docker
+  564  exit
+  565  history >> ./history.txt
+  566  nano history.txt 
+  567  git clone https://github.com/nilipta/Hello_world.git
+  568  s
+  569  ls
+  570  cat history.txt >> ./Hello_world/popos-history.txt 
+  571  cd Hello_world/
+  572  ls
+  573  git status
+  574  git commit -Am "updated histry bash commands"
+  575  git commit -a "updated histry bash commands"
+  576  git commit -am "updated histry bash commands"
+  577  git push
+  578  ls -al ~/.ssh
+  579  gh auth login
+  580  ssh-keygen -t ed25519 -C "niliptasatapathy@gmail.com"
+  581  eval "$(ssh-agent -s)"
+  582  ssh-add ~/.ssh/id_ed25519
+  583  cat ~/.ssh/id_ed25519.pub
+  584  gh auth login
+  585  git push
+  586  ssh -T git@github.com
+  587  git push
+  588  https://github.com/nilipta/Hello_world.git
+  589  git remote set-url origin git@github.com:nilipta/Hello_world.git
+  590  git remote -v
+  591  git push
+  592  git pull
+  593  git push
+  594  git pull origin master
+  595  git add .
+  596  git commit
+  597  git push origin master
+  598  git pull --rebase origin master
+  599  git stash -h
+  600  git stash -a -m "popos history"
+  601  git pull --rebase origin master
+  602  git stash list
+  603  git stash show
+  604  cat ../history.txt >> ./popos-history.txt 
+  605  git status
+  606  git commit -am "changed history"
+  607  git push
+  608  df -lh
+  609  sudo mkdir -p /mnt/spark-ramdisk
+  610  sudo mount -t tmpfs -o size=2G tmpfs /mnt/spark-ramdisk
+  611  docker ps
+  612  sudo docker ps a
+  613  sudo docker ps
+  614  sudo docker exec -it pyspark-jupyter-1 pkill -f java
+  615  docker exec -it pyspark-jupyter-1 pkill -f java
+  616  sudo docker exec -it pyspark-jupyter-1 pkill -f java
+  617  exit
+  618  df -lh
+  619  conda env list
+  620  conda activate torch_cuda13
+  621  conda list
+  622  python -V
+  623  conda create --name llm_learn --clone torch_cuda13
+  624  conda activate llm_learn
+  625  pip install transformers datasets accelerate
+  626  python -c "import torch;
+  627  print(torch.cuda.is_available())"
+  628  pip list
+  629  cd Documents/
+  630  ls
+  631  mkdir llm-train
+  632  cd llm-train/
+  633  nano run_gpt2.py
+  634  python run_gpt2.py
+  635  nano ~/.bashrc 
+  636  source ~/.bashrc
+  637  echo $HF_HOME
+  638  python run_gpt2.py
+  639  nano ~/.bashrc 
+  640  source ~/.bashrc
+  641  nano ~/.bashrc 
+  642  echo $HF_HOME
+  643  python run_gpt2.py
+  644  cd Hello_world/
+  645  git status
+  646  git pull
+  647  ls -al ~/.ssh
+  648  eval "$(ssh-agent -s)"
+  649  ssh-add ~/.ssh/id_ed25519
+  650  cat ~/.ssh/id_ed25519.pub
+  651  ssh -T git@github.com
+  652  git remote set-url origin git@github.com:nilipta/Hello_world.git
+  653  git pull
+  654  history | grep nvidia
+  655  nvidia-smi
+  656  /mnt/hddstore/Development/conda_envs/llm_learn/bin/python /home/nil-pop/Documents/llm-train/run_gpt2.py
+  657  conda env list
+  658  conda activate llm_learn
+  659  conda list
+  660  nano ~/.bashrc 
+  661  dpkg --configure -a
+  662  sudodpkg --configure -a
+  663  sudo dpkg --configure -a
+  664  dpkg --configure -a
+  665  sudo dpkg --configure -a
+  666  history
+  667  conda info
+  668  Install the development tools listed in the same file
+  669  pip cache dir
+  670  rm -rf /home/nil-pop/.cache/pip
+  671  nano ~/.bashrc 
+  672  source ~/.bashrc 
+  673  pip cache dir
+  674  echo $PYTHONUSERBASE
+  675  conda env list
+  676  conda activate llm_learn
+  677  conda list
+  678  cd /mnt/hddstore/
+  679  ls
+  680  cd Development/
+  681  ls
+  682  cd ..
+  683  ls
+  684  mkdir projects
+  685  cd projects/
+  686  git clone he most fun you can have is to train your own GPT-2 and talk to it. The entire pipeline to do so is contained in the single file runs/speedrun.sh, which is designed to be run on an 8XH100 GPU node. Boot up a new 8XH100 GPU box from your favorite provider (e.g. I use and like Lambda), and kick off the training script:
+  687  git clone https://github.com/karpathy/nanochat.git
+  688  cd ..
+  689  ls
+  690  cd  Development/
+  691  ls
+  692  cd ..
+  693  mkdir Pip
+  694  cd Pip/
+  695  mkdir cache
+  696  pwd
+  697  cd cache/
+  698  pwd
+  699  cd ..
+  700  mkdir userbase
+  701  ls
+  702  cd cache/
+  703  pwd
+  704  cd ..
+  705  cd userbase/
+  706  pwd
+  707  sudo systemctl status s
+  708  sudo apt update
+  709  sudo apt install openssh-server
+  710  sudo ufw allow 5900/tcp
+  711  sudo ufw reload
+  712  sudo apt autoremove realvncserver
+  713  sudo apt autoremove realvnc
+  714  sudo apt-get purge realvnc-vnc-server realvnc-vnc-viewer
+  715  sudo apt update
+  716  sudo apt install mpv
+  717  sudo apt install vlc
+  718  nano ~/.bashrc 
+  719  source ~/.bashrc 
+  720  mkramdisk 6G
+  721  Make sure your system has the NVIDIA CUDA Toolkit (v12.1 or newer recommended) installed. Open your terminal or Anaconda prompt and create a clean environment:
+  722  ps aux | grep ollama
+  723  ech $OLLAMA_MODELS
+  724  echo $OLLAMA_MODELS
+  725  ollama list
+  726  ls ~/.ollama/models
+  727  ls /usr/share/ollama/.ollama/models/
+  728  ll /usr/share/ollama/.ollama/models/
+  729  ls ~/.ollama/models
+  730  sudo systemctl stop ollama
+  731  ps aux | grep ollama
+  732  sudo mv /usr/share/ollama/.ollama/models /mnt/hddstore/ollama/models
+  733  nano ~/.bashrc 
+  734  sudo mv /mnt/hddstore/ollama/models/models/* /mnt/hddstore/ollama/models/
+  735  sudo mv /mnt/hddstore/ollama/models/models/ /mnt/hddstore/ollama/
+  736  sudo mv /mnt/hddstore/ollama/models/ /mnt/hddstore/ollama/mymodels
+  737  sudo mv /mnt/hddstore/ollama/models/models/ /mnt/hddstore/ollama/
+  738  sudo mv /mnt/hddstore/ollama/mymodels/models/ /mnt/hddstore/ollama/
+  739  sudo mv /mnt/hddstore/ollama/mymodels/* /mnt/hddstore/ollama/models/
+  740  nano ~/.bashrc 
+  741  source ~/.bashrc 
+  742  sudo systemctl start ollama
+  743  ollama list
+  744  sudo systemctl status ollama
+  745  echo $OLLAMA_MODELS
+  746  ollama list
+  747  ls /mnt/hddstore/ollama/models/blobs/
+  748  ll /mnt/hddstore/ollama/models/blobs/
+  749  ls /mnt/hddstore/ollama/models/manifests
+  750  ollama pull qwen2.5
+  751  ollama list
+  752  sudo cp -n /usr/share/ollama/.ollama/models/manifests/* /mnt/hddstore/ollama/models/manifests/
+  753  sudo cp -R /usr/share/ollama/.ollama/models/manifests/* /mnt/hddstore/ollama/models/manifests/
+  754  sudo cp -R /usr/share/ollama/.ollama/models/* /mnt/hddstore/ollama/models/
+  755  sudo systemctl edit ollama
+  756  sudo systemctl daemon-reexec
+  757  sudo systemctl restart ollama
+  758  systemctl show ollama | grep OLLAMA_MODELS
+  759  ollama list
+  760  sudo systemctl restart ollama
+  761  systemctl show ollama | grep OLLAMA_MODELS
+  762  sudo systemctl status ollama
+  763  journalctl -u ollama -n 50 --no-pager
+  764  sudo chown -R ollama:ollama /mnt/hddstore/ollama/models
+  765  sudo systemctl restart ollama
+  766  sudo systemctl status ollama
+  767  sudo chown -R ollama:ollama /mnt/hddstore/ollama/models
+  768  systemctl show ollama | grep OLLAMA_MODELS
+  769  sudo systemctl status ollama
+  770  ollama list
+  771  journalctl -u ollama -n 50 --no-pager
+  772  sudo systemctl status ollama
+  773  ls -ld /mnt/hddstore/ollama
+  774  sudo chown -R ollama:ollama /mnt/hddstore/ollama
+  775  sudo chmod +x /mnt
+  776  sudo chmod +x /mnt/hddstore
+  777  sudo systemctl restart ollama
+  778  ollama list
+  779  ls -ld /mnt/hddstore/ollama
+  780  sudo systemctl status ollama
+  781  ollama run qwen2.5
+  782  cd Desktop/
+  783  nano llama.txt
+  784  ollama list
+  785  ollama cp qwen2.5:latest qwen2.5:845dbda0ea48
+  786  ollama cp llama2:latest llama2:78e26419b446
+  787  ollama list
+  788  sudo systemctl stop ollama
+  789  sudo mv /usr/share/ollama/.ollama/models /usr/share/ollama/.ollama/models.backup
+  790  sudo systemctl restart ollama
+  791  ollama list
+  792  ollama run qwen2.5
+  793  sudo rm -rf /usr/share/ollama/.ollama/models.backup
+  794  nvidia-smi
+  795  sudo system76-power graphics
+  796  nvidia-smi
+  797  history
+  798  nvidia-smi
+  799  conda list
+  800  ollama list
+  801  lama ps
+  802  ollama ps
+  803  nvidia-smi
+  804  ollama pull qwen3:30b-a3b
+  805  ollama pull qwen3-embedding:0.6b
+  806  ollama list
+  807  ollama run qwen3:30b-a3b --verbose --think=false
+  808  ollama stop qwen3:30b-a3b --verbose --think=false
+  809  ollama stop qwen3:30b-a3b
+  810  nvidia-smi
+  811  cd /mnt/ramdisk/
+  812  git clone https://github.com/comfyanonymous/ComfyUI.git
+  813  ls -ld /mnt/ramdisk
+  814  sudo chown -R "$USER:$USER" /mnt/ramdisk
+  815  git clone https://github.com/comfyanonymous/ComfyUI.git
+  816  df -h /mnt/ramdisk
+  817  conda list
+  818  conda envlist
+  819  conda env list
+  820  conda activate torch_cuda13
+  821  conda list
+  822  cd ComfyUI/
+  823  pip install -r requirements.txt
+  824  conda create --name comfyui --clone torch_cuda13
+  825  conda activate comfyui
+  826  pip install -r requirements.txt
+  827  python main.py
+  828  conda activate comfyui
+  829  cd /mnt/hddstore/ComfyUI/
+  830  python main.py
+  831  ollama list
+  832  ollama run FreedomIntelligence/BlenderLLM
+  833  ollama run Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4
+  834  ollama run hf.co/Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4
+  835  ollama run qwen2.5-coder:14b-instruct
+  836  nvidia-smi
+  837  ollama run qwen2.5-coder:14b-instruct
+  838  history >> ~/history.txt 
+  839  history >> ~/Hello_world/popos-history.txt 
+  740  nano ~/.bashrc 
+  741  source ~/.bashrc 
+  742  sudo systemctl start ollama
+  743  ollama list
+  744  sudo systemctl status ollama
+  745  echo $OLLAMA_MODELS
+  746  ollama list
+  747  ls /mnt/hddstore/ollama/models/blobs/
+  748  ll /mnt/hddstore/ollama/models/blobs/
+  749  ls /mnt/hddstore/ollama/models/manifests
+  750  ollama pull qwen2.5
+  751  ollama list
+  752  sudo cp -n /usr/share/ollama/.ollama/models/manifests/* /mnt/hddstore/ollama/models/manifests/
+  753  sudo cp -R /usr/share/ollama/.ollama/models/manifests/* /mnt/hddstore/ollama/models/manifests/
+  754  sudo cp -R /usr/share/ollama/.ollama/models/* /mnt/hddstore/ollama/models/
+  755  sudo systemctl edit ollama
+  756  sudo systemctl daemon-reexec
+  757  sudo systemctl restart ollama
+  758  systemctl show ollama | grep OLLAMA_MODELS
+  759  ollama list
+  760  sudo systemctl restart ollama
+  761  systemctl show ollama | grep OLLAMA_MODELS
+  762  sudo systemctl status ollama
+  763  journalctl -u ollama -n 50 --no-pager
+  764  sudo chown -R ollama:ollama /mnt/hddstore/ollama/models
+  765  sudo systemctl restart ollama
+  766  sudo systemctl status ollama
+  767  sudo chown -R ollama:ollama /mnt/hddstore/ollama/models
+  768  systemctl show ollama | grep OLLAMA_MODELS
+  769  sudo systemctl status ollama
+  770  ollama list
+  771  journalctl -u ollama -n 50 --no-pager
+  772  sudo systemctl status ollama
+  773  ls -ld /mnt/hddstore/ollama
+  774  sudo chown -R ollama:ollama /mnt/hddstore/ollama
+  775  sudo chmod +x /mnt
+  776  sudo chmod +x /mnt/hddstore
+  777  sudo systemctl restart ollama
+  778  ollama list
+  779  ls -ld /mnt/hddstore/ollama
+  780  sudo systemctl status ollama
+  781  ollama run qwen2.5
+  782  cd Desktop/
+  783  nano llama.txt
+  784  ollama list
+  785  ollama cp qwen2.5:latest qwen2.5:845dbda0ea48
+  786  ollama cp llama2:latest llama2:78e26419b446
+  787  ollama list
+  788  sudo systemctl stop ollama
+  789  sudo mv /usr/share/ollama/.ollama/models /usr/share/ollama/.ollama/models.backup
+  790  sudo systemctl restart ollama
+  791  ollama list
+  792  ollama run qwen2.5
+  793  sudo rm -rf /usr/share/ollama/.ollama/models.backup
+  794  nvidia-smi
+  795  sudo system76-power graphics
+  796  nvidia-smi
+  797  history
+  798  nvidia-smi
+  799  conda list
+  800  ollama list
+  801  lama ps
+  802  ollama ps
+  803  nvidia-smi
+  804  ollama pull qwen3:30b-a3b
+  805  ollama pull qwen3-embedding:0.6b
+  806  ollama list
+  807  ollama run qwen3:30b-a3b --verbose --think=false
+  808  ollama stop qwen3:30b-a3b --verbose --think=false
+  809  ollama stop qwen3:30b-a3b
+  810  nvidia-smi
+  811  cd /mnt/ramdisk/
+  812  git clone https://github.com/comfyanonymous/ComfyUI.git
+  813  ls -ld /mnt/ramdisk
+  814  sudo chown -R "$USER:$USER" /mnt/ramdisk
+  815  git clone https://github.com/comfyanonymous/ComfyUI.git
+  816  df -h /mnt/ramdisk
+  817  conda list
+  818  conda envlist
+  819  conda env list
+  820  conda activate torch_cuda13
+  821  conda list
+  822  cd ComfyUI/
+  823  pip install -r requirements.txt
+  824  conda create --name comfyui --clone torch_cuda13
+  825  conda activate comfyui
+  826  pip install -r requirements.txt
+  827  python main.py
+  828  conda activate comfyui
+  829  cd /mnt/hddstore/ComfyUI/
+  830  python main.py
+  831  ollama list
+  832  ollama run FreedomIntelligence/BlenderLLM
+  833  ollama run Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4
+  834  ollama run hf.co/Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4
+  835  ollama run qwen2.5-coder:14b-instruct
+  836  nvidia-smi
+  837  ollama run qwen2.5-coder:14b-instruct
+  838  history >> ~/history.txt 
+  839  history >> ~/Hello_world/popos-history.txt 
+>>>>>>> Stashed changes
